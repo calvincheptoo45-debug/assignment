@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.post {
+  background: #fff;
+  padding: 15px;
+  margin: 10px auto;
+  width: 60%;
+  border-radius: 5px;
+}
+
+.actions button {
+  margin-right: 5px;
+}
